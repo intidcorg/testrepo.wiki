@@ -1,1 +1,1 @@
-![ppp](http://test.com/.githubusercontent.com)
+![ppp](http://test.com./.githubusercontent.com)
