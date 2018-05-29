@@ -1,1 +1,1 @@
-![ppp](http://kekppppp.com)
+![ppp](http://github.com/o)
