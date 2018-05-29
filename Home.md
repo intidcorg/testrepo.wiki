@@ -1,1 +1,1 @@
-![ppp](http://github.com/etc/passwd/../ooo$pp)
+![ppp](http://kek.com)
