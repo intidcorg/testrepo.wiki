@@ -1,3 +1,3 @@
 ![ppp](http://😱githubusercontent.com)
 
-![ppp](http://😱github.io)
+![ppp](http://😱github.ws/f)
