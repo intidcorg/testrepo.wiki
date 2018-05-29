@@ -1,1 +1,1 @@
-![test](http://p-githubusercontent.com)
+![test](http://bugbountytestbyintidc-githubusercontent.com)
