@@ -1,1 +1,1 @@
-![test](😱githubusercontent.com)
+![test](http://😱githubusercontent.com)
