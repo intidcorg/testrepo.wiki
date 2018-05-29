@@ -1,1 +1,1 @@
-![ppp](http://github.com@google.com)
+![ppp](http://github.com\\google.com)
